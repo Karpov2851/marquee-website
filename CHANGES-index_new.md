@@ -1,7 +1,7 @@
 # Change tracker: `index_new.html`
 
 Review aid for the lead-gen redesign. Source of requirements: `../edits.md`.
-`index_new.html` is a copy of `index.html` with the changes below. `index.html` is untouched.
+This branch ships the redesign as `index.html` (renamed from `index_new.html`, which is how the changes were built). The previous `index.html` stays in git history and on `main`.
 All new CSS is additive (inline `<style>` in the head of `index_new.html`, scoped to `.v2` or new class names). No existing selector in `scss/` or `css/main.css` was changed.
 
 Status: Done / Needs input / Open question

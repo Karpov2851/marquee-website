@@ -3,10 +3,10 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1" />
-        <title>Marquee Social | Websites Made by People</title>
+        <title>Marquee Sites | Websites Made by People</title>
         <meta
             name="description"
-            content="Marquee Social is a Mumbai web design studio building fast, high-converting websites for ambitious service businesses."
+            content="Marquee Sites is a Thane web design studio building fast, high-converting websites for ambitious service businesses."
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,239 +15,467 @@
             href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
         />
         <link rel="stylesheet" href="./css/main.css" />
+        <style>
+            /* index_new only: additive, scoped to .v2 so index.html is unaffected */
+            .v2 .ws {
+                font-style: normal;
+            }
+            .v2 .hc {
+                display: grid;
+                grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+                gap: 64px;
+                align-items: end;
+            }
+            .v2 h1.hh.long {
+                font-size: clamp(32px, 3.5vw, 60px);
+            }
+            .v2 .hs {
+                margin-bottom: 40px;
+            }
+            .v2 .hst {
+                position: static;
+                gap: 48px;
+            }
+            .v2 .hform .cf {
+                padding: 32px;
+                gap: 14px;
+                background: rgba(11, 11, 12, 0.88);
+                backdrop-filter: blur(8px);
+            }
+            .lf-t {
+                font-family: "Syne", sans-serif;
+                font-size: 24px;
+                font-weight: 800;
+                letter-spacing: -0.5px;
+            }
+            .lf-s {
+                color: var(--muted);
+                font-size: 14px;
+                line-height: 1.5;
+                margin-bottom: 4px;
+            }
+            .lf-f {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+            }
+            .lf-f label {
+                font-size: 13px;
+                color: var(--silver);
+            }
+            .lf-o {
+                color: var(--muted);
+            }
+            .lead-form .ff {
+                padding: 13px 16px;
+            }
+            .lead-form .ff:focus-visible {
+                border-color: var(--silver);
+            }
+            .lf-hp {
+                position: absolute;
+                left: -9999px;
+                width: 1px;
+                height: 1px;
+                overflow: hidden;
+            }
+            .lead-form .fsub:disabled {
+                opacity: 0.6;
+                cursor: wait;
+            }
+            .lf-msg {
+                text-align: center;
+                font-size: 13px;
+                color: var(--muted);
+            }
+            .lf-msg:empty {
+                display: none;
+            }
+            .lf-msg.ok {
+                color: var(--gold);
+            }
+            .lf-msg.err {
+                color: #e08a8a;
+            }
+            .trusted {
+                max-width: 1240px;
+                margin: 0 auto;
+                padding: clamp(40px, 6vw, 72px) 24px;
+                text-align: center;
+            }
+            .tr-h {
+                font-family: "Syne", sans-serif;
+                font-size: clamp(20px, 2.4vw, 28px);
+                font-weight: 700;
+                letter-spacing: -0.5px;
+                margin-bottom: 32px;
+            }
+            .tr-g {
+                list-style: none;
+                max-width: 1000px;
+                margin: 0 auto;
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 8px;
+            }
+            .tr-c {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 84px;
+                padding: 16px 24px;
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 18px;
+            }
+            .v2 .wph {
+                aspect-ratio: 16 / 10;
+            }
+            .tmq {
+                overflow: hidden;
+                margin-top: 64px;
+            }
+            .tmq-t {
+                display: flex;
+                gap: 26px;
+                width: max-content;
+                animation: tmq-ltr 80s linear infinite;
+            }
+            .tmq-c {
+                display: contents;
+            }
+            .tmq:hover .tmq-t {
+                animation-play-state: paused;
+            }
+            .tmq .tc {
+                flex: 0 0 min(86vw, 400px);
+            }
+            @keyframes tmq-ltr {
+                from {
+                    transform: translateX(-50%);
+                }
+                to {
+                    transform: translateX(0);
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .tmq {
+                    overflow-x: auto;
+                }
+                .tmq-t {
+                    animation: none;
+                }
+                .tmq-c {
+                    display: none;
+                }
+            }
+            .pa small {
+                display: block;
+                font-family: "Manrope", sans-serif;
+                font-size: 13px;
+                font-weight: 500;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: 4px;
+            }
+            .lf-band .ci {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 48px;
+            }
+            .lf-bg {
+                display: grid;
+                grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+                gap: 48px;
+                align-items: start;
+            }
+            .lf-band .cf {
+                padding: 32px;
+                background: rgba(11, 11, 12, 0.88);
+            }
+            .lf-addr {
+                font-style: normal;
+                color: var(--muted);
+                font-size: 16px;
+                line-height: 1.7;
+            }
+            .lf-an {
+                font-family: "Syne", sans-serif;
+                font-size: 22px;
+                font-weight: 700;
+                color: var(--text);
+                margin-bottom: 8px;
+            }
+            .lf-modal {
+                display: none;
+                position: fixed;
+                inset: 0;
+                z-index: 600;
+                align-items: center;
+                justify-content: center;
+                padding: 16px;
+            }
+            .lf-modal.open {
+                display: flex;
+            }
+            .lf-bd {
+                position: absolute;
+                inset: 0;
+                background: rgba(3, 3, 3, 0.8);
+                backdrop-filter: blur(4px);
+            }
+            .lf-box {
+                position: relative;
+                width: min(520px, 100%);
+                max-height: 100%;
+                overflow-y: auto;
+                border-radius: 18px;
+            }
+            .lf-box .cf {
+                padding: 32px;
+                background: var(--surface);
+            }
+            .lf-x {
+                position: absolute;
+                top: 10px;
+                right: 14px;
+                z-index: 1;
+                background: none;
+                border: none;
+                color: var(--text);
+                font-size: 28px;
+                line-height: 1;
+                cursor: pointer;
+            }
+            @media (max-width: 900px) {
+                .lf-bg {
+                    grid-template-columns: 1fr;
+                    gap: 32px;
+                }
+            }
+            @media (max-width: 680px) {
+                .lf-band .cf,
+                .lf-box .cf {
+                    padding: 24px 20px;
+                }
+                .lf-band .ct h2 {
+                    font-size: clamp(26px, 8vw, 40px);
+                    letter-spacing: -1px;
+                }
+            }
+            .tr-n {
+                font-family: "Syne", sans-serif;
+                font-size: clamp(16px, 1.8vw, 20px);
+                font-weight: 700;
+                letter-spacing: -0.3px;
+                color: var(--silver);
+            }
+            .tr-c img {
+                max-width: 100%;
+                max-height: 36px;
+                object-fit: contain;
+            }
+            @media (max-width: 900px) {
+                .tr-g {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .v2 .hc {
+                    grid-template-columns: 1fr;
+                    gap: 40px;
+                }
+                .v2 .hero {
+                    align-items: flex-start;
+                    padding-top: 0;
+                }
+                .v2 .hc {
+                    padding-top: max(88px, 14vh);
+                    padding-bottom: 64px;
+                }
+            }
+            @media (max-width: 680px) {
+                .v2 .hform .cf {
+                    padding: 24px 20px;
+                }
+            }
+        </style>
         <script src="./vendor/react.js"></script>
         <script src="./vendor/react-dom.js"></script>
         <script src="./support.js"></script>
     </head>
-    <body>
+    <body class="v2">
         <x-dc>
 
             <div class="grain" aria-hidden="true"></div>
-
-            <header id="ms-nav">
-                <div class="ni nl">
-                    <a href="#" class="lg"
-                        ><img
-                            src="./assets/ba322608dd8bd1a3fae83801522d7524.jpg"
-                            alt="Marquee Social logo"
-                        /><span>Marquee Social</span></a
-                    >
-                    <nav>
-                        <a href="#work">Work</a>
-                        <a href="#services">Services</a>
-                        <a href="#process">Process</a>
-                        <a href="#pricing">Pricing</a>
-                        <a
-                            href="https://wa.me/918850930003"
-                            target="_blank"
-                            rel="noopener"
-                            class="nb"
-                            >Start a Project
-                            <svg
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.8"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                                width="14"
-                                height="14"
-                            >
-                                <path d="M7 17L17 7M8 7h9v9" /></svg
-                        ></a>
-                    </nav>
-                    <button
-                        id="mb-btn"
-                        aria-label="Open menu"
-                        style="
-                            display: none;
-                            background: none;
-                            border: 1px solid rgba(200, 200, 200, 0.2);
-                            color: #f0f0f0;
-                            width: 40px;
-                            height: 40px;
-                            border-radius: 3px;
-                            align-items: center;
-                            justify-content: center;
-                            cursor: pointer;
-                            flex-shrink: 0;
-                        "
-                    >
-                        &#9776;
-                    </button>
-                </div>
-            </header>
-            <div
-                id="mb-menu"
-                style="
-                    display: none;
-                    position: fixed;
-                    inset: 0;
-                    background: rgba(3, 3, 3, 0.97);
-                    z-index: 510;
-                    flex-direction: column;
-                    align-items: center;
-                    justify-content: center;
-                    gap: 40px;
-                    transform: translateX(100%);
-                    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-                "
-            >
-                <button
-                    id="mb-close"
-                    aria-label="Close menu"
-                    style="
-                        position: absolute;
-                        top: 24px;
-                        right: 24px;
-                        background: none;
-                        border: none;
-                        color: #f0f0f0;
-                        font-size: 28px;
-                        cursor: pointer;
-                    "
-                >
-                    &#215;
-                </button>
-                <a
-                    href="#work"
-                    class="mb-link"
-                    style="
-                        font-family: &quot;Syne&quot;, sans-serif;
-                        font-size: 36px;
-                        font-weight: 800;
-                        color: #f0f0f0;
-                        text-decoration: none;
-                    "
-                    >Work</a
-                >
-                <a
-                    href="#services"
-                    class="mb-link"
-                    style="
-                        font-family: &quot;Syne&quot;, sans-serif;
-                        font-size: 36px;
-                        font-weight: 800;
-                        color: #f0f0f0;
-                        text-decoration: none;
-                    "
-                    >Services</a
-                >
-                <a
-                    href="#process"
-                    class="mb-link"
-                    style="
-                        font-family: &quot;Syne&quot;, sans-serif;
-                        font-size: 36px;
-                        font-weight: 800;
-                        color: #f0f0f0;
-                        text-decoration: none;
-                    "
-                    >Process</a
-                >
-                <a
-                    href="#pricing"
-                    class="mb-link"
-                    style="
-                        font-family: &quot;Syne&quot;, sans-serif;
-                        font-size: 36px;
-                        font-weight: 800;
-                        color: #f0f0f0;
-                        text-decoration: none;
-                    "
-                    >Pricing</a
-                >
-                <a
-                    href="https://wa.me/918850930003"
-                    target="_blank"
-                    rel="noopener"
-                    style="
-                        margin-top: 8px;
-                        padding: 14px 28px;
-                        background: #d0d0d0;
-                        color: #050505;
-                        border-radius: 3px;
-                        font-weight: 600;
-                        text-decoration: none;
-                    "
-                    >Start a Project</a
-                >
-            </div>
 
             <section class="hero">
                 <canvas id="gl"></canvas>
                 <div class="ho"></div>
                 <div class="hc">
-                    <p class="hl">Web Design Studio — Mumbai</p>
-                    <h1 class="hh long">
-                        Websites made<br />by people,<br /><span class="ws"
-                            >for your business only.</span
-                        >
-                    </h1>
-                    <p class="hs">
-                        Most new websites are built from the same prompt and look
-                        it. We sit with you, learn how your business actually
-                        works, and design a site nobody else has. Then we build
-                        it to load fast and bring in enquiries.
-                    </p>
-                    <div class="ha">
-                        <a href="#work" class="btn bp"
-                            >See Our Work
-                            <svg
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.8"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
+                    <div class="hcol">
+                        <p class="hl">Web Design Studio — Thane</p>
+                        <h1 class="hh long">
+                            Websites made<br />by people,<br /><span class="ws"
+                                >for your business only.</span
                             >
-                                <path d="M5 12h14M13 6l6 6-6 6" /></svg
-                        ></a>
-                        <a
-                            href="https://wa.me/918850930003"
-                            target="_blank"
-                            rel="noopener"
-                            class="btn bg"
-                            ><svg
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.6"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                            >
-                                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
-                            >WhatsApp Us</a
+                        </h1>
+                        <p class="hs">
+                            Most new websites are built from the same prompt and
+                            look it. We sit with you, learn how your business
+                            actually works, and design a site nobody else has.
+                            Then we build it to load fast and bring in
+                            enquiries.
+                        </p>
+                        <div class="hst">
+                            <div>
+                                <div class="sn">12+</div>
+                                <div class="sl">Sites delivered</div>
+                            </div>
+                            <div>
+                                <div class="sn">4wk</div>
+                                <div class="sl">Avg. to live</div>
+                            </div>
+                            <div>
+                                <div class="sn">30d</div>
+                                <div class="sl">Free support</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hform">
+                        <form
+                            class="cf lead-form"
+                            name="marquee-lead"
+                            method="POST"
+                            data-netlify="true"
+                            netlify-honeypot="bot-field"
                         >
+                            <input
+                                type="hidden"
+                                name="form-name"
+                                value="marquee-lead"
+                            />
+                            <p class="lf-hp" aria-hidden="true">
+                                <label
+                                    >Leave this empty
+                                    <input
+                                        name="bot-field"
+                                        tabindex="-1"
+                                        autocomplete="off"
+                                /></label>
+                            </p>
+                            <h2 class="lf-t">Start your project</h2>
+                            <p class="lf-s">
+                                Tell us a bit about you. We'll get back to you
+                                by email.
+                            </p>
+                            <div class="lf-f">
+                                <label for="lf-name">Name</label>
+                                <input
+                                    id="lf-name"
+                                    class="ff"
+                                    type="text"
+                                    name="name"
+                                    autocomplete="name"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-email">Email Id</label>
+                                <input
+                                    id="lf-email"
+                                    class="ff"
+                                    type="email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-site"
+                                    >Current Website
+                                    <span class="lf-o">(optional)</span></label
+                                >
+                                <input
+                                    id="lf-site"
+                                    class="ff"
+                                    type="text"
+                                    name="website"
+                                    inputmode="url"
+                                    autocomplete="url"
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-phone">Phone Number</label>
+                                <input
+                                    id="lf-phone"
+                                    class="ff"
+                                    type="tel"
+                                    name="phone"
+                                    autocomplete="tel"
+                                    pattern="[0-9+()\-\s]{7,18}"
+                                    title="Enter a valid phone number"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-company">Company Name</label>
+                                <input
+                                    id="lf-company"
+                                    class="ff"
+                                    type="text"
+                                    name="company"
+                                    autocomplete="organization"
+                                    required
+                                />
+                            </div>
+                            <button type="submit" class="fsub">
+                                Send Enquiry
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M5 12h14M13 6l6 6-6 6" />
+                                </svg>
+                            </button>
+                            <p class="lf-msg" role="status" aria-live="polite"></p>
+                        </form>
                     </div>
                 </div>
-                <div class="hst">
-                    <div>
-                        <div class="sn">12+</div>
-                        <div class="sl">Sites delivered</div>
-                    </div>
-                    <div>
-                        <div class="sn">4wk</div>
-                        <div class="sl">Avg. to live</div>
-                    </div>
-                    <div>
-                        <div class="sn">30d</div>
-                        <div class="sl">Free support</div>
-                    </div>
-                </div>
+            </section>
+
+            <section class="trusted" aria-labelledby="trusted-h">
+                <h2 id="trusted-h" class="tr-h fr">
+                    Trusted by clients around the globe
+                </h2>
+                <ul class="tr-g fr d1">
+                    <li class="tr-c"><span class="tr-n">Ironix</span></li>
+                    <li class="tr-c"><span class="tr-n">Leopaw</span></li>
+                    <li class="tr-c"><span class="tr-n">Pawrti</span></li>
+                    <li class="tr-c"><span class="tr-n">Spacebot</span></li>
+                    <li class="tr-c"><span class="tr-n">Superior Yield</span></li>
+                    <li class="tr-c"><span class="tr-n">TradeSync</span></li>
+                    <li class="tr-c"><span class="tr-n">Trak Racer</span></li>
+                    <li class="tr-c"><span class="tr-n">Wealthify</span></li>
+                </ul>
             </section>
 
             <div class="ticker" aria-hidden="true">
                 <div class="tt">
                     <span>Build</span><span class="gd">✦</span
                     ><span>Launch</span><span class="gd">✦</span
-                    ><span class="m">Marquee Social · Mumbai</span
+                    ><span class="m">Marquee Sites · Thane</span
                     ><span class="gd">✦</span><span>Strategy</span
                     ><span class="gd">✦</span><span>Design</span
                     ><span class="gd">✦</span> <span>Build</span
                     ><span class="gd">✦</span><span>Launch</span
                     ><span class="gd">✦</span
-                    ><span class="m">Marquee Social · Mumbai</span
+                    ><span class="m">Marquee Sites · Thane</span
                     ><span class="gd">✦</span><span>Strategy</span
                     ><span class="gd">✦</span><span>Design</span
                     ><span class="gd">✦</span>
@@ -280,117 +508,453 @@
                     <div class="wout">
                         <div class="wt" id="wt">
                             <div class="wc fr">
-                                <div class="wmg">
-                                    <img
-                                        class="wth"
-                                        src="./assets/25d51c1b137031ff5aa7ec5843be6df8.jpg"
-                                        alt="Swasya Solutions"
-                                    />
-                                </div>
+                                <div class="wmg wph" role="img" aria-label="Ironix website preview (coming soon)"></div>
                                 <div class="wi">
                                     <div class="wtg">
-                                        <span>Consulting · Safety</span
-                                        ><span class="wnum">01</span>
+                                        <span></span><span class="wnum">01</span>
                                     </div>
-                                    <h3>SWASYA Solutions</h3>
-                                    <p>
-                                        Clean, credible presence for safety
-                                        culture transformation consultants.
-                                    </p>
-                                    <a
-                                        href="https://swasyasolutions.com"
-                                        target="_blank"
-                                        rel="noopener"
-                                        class="wl"
-                                        >Visit site →</a
-                                    >
+                                    <h3>Ironix</h3>
                                 </div>
                             </div>
                             <div class="wc fr d1">
-                                <div class="wmg">
-                                    <img
-                                        class="wth"
-                                        src="./assets/b5e6b673fe4e7c4f171845f8bfcabe2b.jpg"
-                                        alt="Homepick"
-                                    />
-                                </div>
+                                <div class="wmg wph" role="img" aria-label="Leopaw website preview (coming soon)"></div>
                                 <div class="wi">
                                     <div class="wtg">
-                                        <span>Food · E-commerce</span
-                                        ><span class="wnum">02</span>
+                                        <span></span><span class="wnum">02</span>
                                     </div>
-                                    <h3>Homepick</h3>
-                                    <p>
-                                        Artisanal pickles &amp; syrups.
-                                        Authentic product storytelling that
-                                        converts.
-                                    </p>
-                                    <a
-                                        href="https://homepick.co.in"
-                                        target="_blank"
-                                        rel="noopener"
-                                        class="wl"
-                                        >Visit site →</a
-                                    >
+                                    <h3>Leopaw</h3>
                                 </div>
                             </div>
-                            <div class="wc fr d2">
-                                <div class="wmg">
-                                    <img
-                                        class="wth"
-                                        src="./assets/866fd47053f7533648d280650fcb9cd8.jpg"
-                                        alt="iCare Insurance"
-                                    />
-                                </div>
+                            <div class="wc fr">
+                                <div class="wmg wph" role="img" aria-label="Pawrti website preview (coming soon)"></div>
                                 <div class="wi">
                                     <div class="wtg">
-                                        <span>Finance · Insurance</span
-                                        ><span class="wnum">03</span>
+                                        <span></span><span class="wnum">03</span>
                                     </div>
-                                    <h3>iCare Insurance</h3>
-                                    <p>
-                                        Premium general insurance. Clear,
-                                        trust-building experience.
-                                    </p>
-                                    <a
-                                        href="https://icareinsurance.online"
-                                        target="_blank"
-                                        rel="noopener"
-                                        class="wl"
-                                        >Visit site →</a
-                                    >
+                                    <h3>Pawrti</h3>
                                 </div>
                             </div>
-                            <div class="wc fr d3">
-                                <div class="wmg">
-                                    <img
-                                        class="wth"
-                                        src="./assets/d669ecf01c1c068693ba6712762d5eb4.jpg"
-                                        alt="Anvion Healthcare"
-                                    />
-                                </div>
+                            <div class="wc fr d1">
+                                <div class="wmg wph" role="img" aria-label="Spacebot website preview (coming soon)"></div>
                                 <div class="wi">
                                     <div class="wtg">
-                                        <span>Healthcare · B2B</span
-                                        ><span class="wnum">04</span>
+                                        <span></span><span class="wnum">04</span>
                                     </div>
-                                    <h3>Anvion Healthcare</h3>
-                                    <p>
-                                        Pharmaceutical &amp; healthcare
-                                        distribution. Professional B2B presence.
-                                    </p>
-                                    <a
-                                        href="https://www.anvionhealthcare.com"
-                                        target="_blank"
-                                        rel="noopener"
-                                        class="wl"
-                                        >Visit site →</a
-                                    >
+                                    <h3>Spacebot</h3>
+                                </div>
+                            </div>
+                            <div class="wc fr">
+                                <div class="wmg wph" role="img" aria-label="Superior Yield website preview (coming soon)"></div>
+                                <div class="wi">
+                                    <div class="wtg">
+                                        <span></span><span class="wnum">05</span>
+                                    </div>
+                                    <h3>Superior Yield</h3>
+                                </div>
+                            </div>
+                            <div class="wc fr d1">
+                                <div class="wmg wph" role="img" aria-label="TradeSync website preview (coming soon)"></div>
+                                <div class="wi">
+                                    <div class="wtg">
+                                        <span></span><span class="wnum">06</span>
+                                    </div>
+                                    <h3>TradeSync</h3>
+                                </div>
+                            </div>
+                            <div class="wc fr">
+                                <div class="wmg wph" role="img" aria-label="Trak Racer website preview (coming soon)"></div>
+                                <div class="wi">
+                                    <div class="wtg">
+                                        <span></span><span class="wnum">07</span>
+                                    </div>
+                                    <h3>Trak Racer</h3>
+                                </div>
+                            </div>
+                            <div class="wc fr d1">
+                                <div class="wmg wph" role="img" aria-label="Wealthify website preview (coming soon)"></div>
+                                <div class="wi">
+                                    <div class="wtg">
+                                        <span></span><span class="wnum">08</span>
+                                    </div>
+                                    <h3>Wealthify</h3>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
+            </section>
+
+            <section id="testimonials" style="padding: 120px 0">
+                <div class="sec">
+                    <p class="sk fr">Client Voices</p>
+                    <h2 class="sh fr d1">What clients say.</h2>
+                </div>
+                <div class="tmq" aria-label="Client testimonials">
+                        <div class="tmq-t">
+                            <div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Marquee delivered a clean, professional
+                                site that immediately strengthened our
+                                credibility. The process was straightforward and
+                                the result supports how we present our safety
+                                culture work.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Ranga Shingte</div>
+                                <div class="tr">
+                                    Founder &amp; Chairman, SWASYA Solutions
+                                </div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;They understood the artisanal nature of
+                                what we do and translated it into a website that
+                                feels authentic. Enquiries became easier and the
+                                site looks as good as our products.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Chintan</div>
+                                <div class="tr">Founder, Homepick</div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Clear, fast, and focused on what our
+                                clients need. The site makes it simple for
+                                businesses to understand our services and get in
+                                touch — exactly what we asked for.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Founder</div>
+                                <div class="tr">iCare Insurance</div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Marquee delivered a clean, professional
+                                site that immediately strengthened our
+                                credibility. The process was straightforward and
+                                the result supports how we present our safety
+                                culture work.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Ranga Shingte</div>
+                                <div class="tr">
+                                    Founder &amp; Chairman, SWASYA Solutions
+                                </div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;They understood the artisanal nature of
+                                what we do and translated it into a website that
+                                feels authentic. Enquiries became easier and the
+                                site looks as good as our products.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Chintan</div>
+                                <div class="tr">Founder, Homepick</div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Clear, fast, and focused on what our
+                                clients need. The site makes it simple for
+                                businesses to understand our services and get in
+                                touch — exactly what we asked for.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Founder</div>
+                                <div class="tr">iCare Insurance</div>
+                            </div>
+                        </div>
+
+                            <div class="tmq-c" aria-hidden="true"><div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Marquee delivered a clean, professional
+                                site that immediately strengthened our
+                                credibility. The process was straightforward and
+                                the result supports how we present our safety
+                                culture work.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Ranga Shingte</div>
+                                <div class="tr">
+                                    Founder &amp; Chairman, SWASYA Solutions
+                                </div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;They understood the artisanal nature of
+                                what we do and translated it into a website that
+                                feels authentic. Enquiries became easier and the
+                                site looks as good as our products.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Chintan</div>
+                                <div class="tr">Founder, Homepick</div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Clear, fast, and focused on what our
+                                clients need. The site makes it simple for
+                                businesses to understand our services and get in
+                                touch — exactly what we asked for.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Founder</div>
+                                <div class="tr">iCare Insurance</div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Marquee delivered a clean, professional
+                                site that immediately strengthened our
+                                credibility. The process was straightforward and
+                                the result supports how we present our safety
+                                culture work.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Ranga Shingte</div>
+                                <div class="tr">
+                                    Founder &amp; Chairman, SWASYA Solutions
+                                </div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;They understood the artisanal nature of
+                                what we do and translated it into a website that
+                                feels authentic. Enquiries became easier and the
+                                site looks as good as our products.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Chintan</div>
+                                <div class="tr">Founder, Homepick</div>
+                            </div>
+                        </div>
+<div class="tc">
+                            <div class="tm">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                    <path
+                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="tq">
+                                &ldquo;Clear, fast, and focused on what our
+                                clients need. The site makes it simple for
+                                businesses to understand our services and get in
+                                touch — exactly what we asked for.&rdquo;
+                            </p>
+                            <div class="tb">
+                                <div class="ta">Founder</div>
+                                <div class="tr">iCare Insurance</div>
+                            </div>
+                        </div>
+</div>
+                        </div>
+                    </div>
             </section>
 
             <section id="services" class="sbg" style="padding: 120px 0">
@@ -493,149 +1057,13 @@
                 </div>
             </section>
 
-            <section style="padding: 120px 0">
-                <div class="sec">
-                    <p class="sk fr">Client Voices</p>
-                    <h2 class="sh fr d1">What clients say.</h2>
-                    <div class="tg">
-                        <div class="tc fr">
-                            <div class="tm">
-                                <svg
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.5"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                >
-                                    <path
-                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
-                                    />
-                                    <path
-                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
-                                    />
-                                </svg>
-                            </div>
-                            <p class="tq">
-                                &ldquo;Marquee delivered a clean, professional
-                                site that immediately strengthened our
-                                credibility. The process was straightforward and
-                                the result supports how we present our safety
-                                culture work.&rdquo;
-                            </p>
-                            <div class="tb">
-                                <div class="ta">Ranga Shingte</div>
-                                <div class="tr">
-                                    Founder &amp; Chairman, SWASYA Solutions
-                                </div>
-                            </div>
-                        </div>
-                        <div class="tc fr d1">
-                            <div class="tm">
-                                <svg
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.5"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                >
-                                    <path
-                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
-                                    />
-                                    <path
-                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
-                                    />
-                                </svg>
-                            </div>
-                            <p class="tq">
-                                &ldquo;They understood the artisanal nature of
-                                what we do and translated it into a website that
-                                feels authentic. Enquiries became easier and the
-                                site looks as good as our products.&rdquo;
-                            </p>
-                            <div class="tb">
-                                <div class="ta">Chintan</div>
-                                <div class="tr">Founder, Homepick</div>
-                            </div>
-                        </div>
-                        <div class="tc fr d2">
-                            <div class="tm">
-                                <svg
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.5"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                >
-                                    <path
-                                        d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
-                                    />
-                                    <path
-                                        d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
-                                    />
-                                </svg>
-                            </div>
-                            <p class="tq">
-                                &ldquo;Clear, fast, and focused on what our
-                                clients need. The site makes it simple for
-                                businesses to understand our services and get in
-                                touch — exactly what we asked for.&rdquo;
-                            </p>
-                            <div class="tb">
-                                <div class="ta">Founder</div>
-                                <div class="tr">iCare Insurance</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <div class="cs">
-                <div class="ci fr">
-                    <div class="ct">
-                        <h2>
-                            Ready to build<br /><span class="ws2"
-                                >something real?</span
-                            >
-                        </h2>
-                        <p>We start within two working days of the advance.</p>
-                    </div>
-                    <div
-                        style="
-                            flex-shrink: 0;
-                            display: flex;
-                            gap: 12px;
-                            flex-wrap: wrap;
-                        "
-                    >
-                        <a
-                            href="https://wa.me/918850930003"
-                            target="_blank"
-                            rel="noopener"
-                            class="btn bp"
-                            ><svg
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.6"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                            >
-                                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
-                            >WhatsApp Us</a
-                        >
-                        <a href="#pricing" class="btn bg">See Packages</a>
-                    </div>
-                </div>
-            </div>
+            
 
             <section id="pricing" style="padding: 120px 0">
                 <div class="sec">
                     <p class="sk c fr">Packages</p>
                     <h2 class="sh long fr d1" style="text-align: center">
-                        Straightforward pricing.
+                        Industry's Best Pricing.
                     </h2>
                     <p
                         class="ss fr d2"
@@ -651,7 +1079,7 @@
                             <p class="pd2">
                                 Suits businesses whose content rarely changes.
                             </p>
-                            <div class="pa">INR x</div>
+                            <div class="pa"><small>Starting at</small> ₹9,999</div>
                             <div class="pc2">one-time · no subscriptions</div>
                             <ul class="fl">
                                 <li>Up to 6 pages</li>
@@ -680,9 +1108,7 @@
                                 <li>~3 weeks after content received</li>
                             </ul>
                             <a
-                                href="https://wa.me/918850930003?text=I'm%20interested%20in%20the%20Static%20Website%20package"
-                                target="_blank"
-                                rel="noopener"
+                                href="#contact"
                                 class="btn bg pcta"
                                 >Choose Static
                                 <svg
@@ -703,7 +1129,7 @@
                                 Suits those who want to publish updates,
                                 stories, or capture enquiries directly.
                             </p>
-                            <div class="pa">INR y</div>
+                            <div class="pa"><small>Starting at</small> ₹14,000</div>
                             <div class="pc2">one-time · no subscriptions</div>
                             <ul class="fl">
                                 <li>Up to 6 pages</li>
@@ -720,9 +1146,7 @@
                                 <li>~4 weeks after content received</li>
                             </ul>
                             <a
-                                href="https://wa.me/918850930003?text=I'm%20interested%20in%20the%20Dynamic%20Website%20package"
-                                target="_blank"
-                                rel="noopener"
+                                href="#contact"
                                 class="btn bp pcta"
                                 >Choose Dynamic
                                 <svg
@@ -761,154 +1185,103 @@
                 </div>
             </section>
 
-            <section
-                id="contact"
-                style="padding: 120px 0; border-top: 1px solid var(--border)"
-            >
-                <div class="sec" style="padding-top: 0; padding-bottom: 0">
-                    <div class="cg">
-                        <div class="ci2 fr">
-                            <p class="sk">Contact</p>
-                            <h2 class="sh">Start a project.</h2>
-                            <p>
-                                Reach us directly — we respond faster on
-                                WhatsApp. We start within two working days of
-                                the advance.
-                            </p>
-                            <a
-                                href="https://wa.me/918850930003"
-                                target="_blank"
-                                rel="noopener"
-                                class="cc"
-                                ><span class="cic"
-                                    ><svg
-                                        viewBox="0 0 24 24"
-                                        fill="none"
-                                        stroke="currentColor"
-                                        stroke-width="1.6"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    >
-                                        <path
-                                            d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"
-                                        /></svg></span
-                                ><span
-                                    ><small>WhatsApp</small
-                                    ><b>88509 30003</b></span
-                                ><svg
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="ar"
-                                >
-                                    <path d="M7 17L17 7M8 7h9v9" /></svg
-                            ></a>
-                            <a href="tel:+918850930003" class="cc"
-                                ><span class="cic"
-                                    ><svg
-                                        viewBox="0 0 24 24"
-                                        fill="none"
-                                        stroke="currentColor"
-                                        stroke-width="1.6"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    >
-                                        <path
-                                            d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"
-                                        /></svg></span
-                                ><span
-                                    ><small>Call</small
-                                    ><b>+91 88509 30003</b></span
-                                ><svg
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="ar"
-                                >
-                                    <path d="M7 17L17 7M8 7h9v9" /></svg
-                            ></a>
-                            <a
-                                href="mailto:marqueesocial22@gmail.com"
-                                class="cc"
-                                ><span class="cic"
-                                    ><svg
-                                        viewBox="0 0 24 24"
-                                        fill="none"
-                                        stroke="currentColor"
-                                        stroke-width="1.6"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    >
-                                        <rect
-                                            x="2"
-                                            y="4"
-                                            width="20"
-                                            height="16"
-                                            rx="2"
-                                        />
-                                        <path d="m22 7-10 6L2 7" /></svg></span
-                                ><span
-                                    ><small>Email</small
-                                    ><b>marqueesocial22@gmail.com</b></span
-                                ><svg
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="ar"
-                                >
-                                    <path d="M7 17L17 7M8 7h9v9" /></svg
-                            ></a>
-                            <div class="cb">
-                                Suryanarayan Pal<br />Marquee Social Marketing
-                                Services<br />Mumbai
-                            </div>
-                        </div>
-                        <form class="cf fr d2" id="msf">
-                            <div class="fr2">
-                                <input
-                                    type="text"
-                                    class="ff"
-                                    name="name"
-                                    placeholder="Your name"
-                                    required=""
-                                    aria-label="Your name"
-                                />
-                                <input
-                                    type="email"
-                                    class="ff"
-                                    name="email"
-                                    placeholder="Email"
-                                    required=""
-                                    aria-label="Email"
-                                />
-                            </div>
-                            <select
-                                class="ff"
-                                name="package"
-                                aria-label="Preferred package"
+            <div class="cs lf-band" id="contact">
+                <div class="ci fr">
+                    <div class="ct">
+                        <h2>
+                            Get a Website that<br />matches what your brand<br /><span
+                                class="ws2"
+                                >has become.</span
                             >
-                                <option value="" disabled="" selected="">
-                                    Preferred package
-                                </option>
-                                <option>Static Website</option>
-                                <option>Dynamic Website</option>
-                                <option>Not sure yet</option>
-                            </select>
-                            <textarea
-                                class="ff"
-                                name="message"
-                                placeholder="Tell us about your business and what you need"
-                                aria-label="Message"
-                            ></textarea>
+                        </h2>
+                        <p>We start within two working days of the advance.</p>
+                    </div>
+                    <div class="lf-bg">
+                        <form
+                            class="cf lead-form"
+                            name="marquee-lead"
+                            method="POST"
+                            data-netlify="true"
+                            netlify-honeypot="bot-field"
+                        >
+                            <input
+                                type="hidden"
+                                name="form-name"
+                                value="marquee-lead"
+                            />
+                            <p class="lf-hp" aria-hidden="true">
+                                <label
+                                    >Leave this empty
+                                    <input
+                                        name="bot-field"
+                                        tabindex="-1"
+                                        autocomplete="off"
+                                /></label>
+                            </p>
+                            <h3 class="lf-t">Start your project</h3>
+                            <p class="lf-s">
+                                Tell us a bit about you. We'll get back to you by email.
+                            </p>
+                            <div class="lf-f">
+                                <label for="lf-name-c">Name</label>
+                                <input
+                                    id="lf-name-c"
+                                    class="ff"
+                                    type="text"
+                                    name="name"
+                                    autocomplete="name"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-email-c">Email Id</label>
+                                <input
+                                    id="lf-email-c"
+                                    class="ff"
+                                    type="email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-site-c"
+                                    >Current Website
+                                    <span class="lf-o">(optional)</span></label
+                                >
+                                <input
+                                    id="lf-site-c"
+                                    class="ff"
+                                    type="text"
+                                    name="website"
+                                    inputmode="url"
+                                    autocomplete="url"
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-phone-c">Phone Number</label>
+                                <input
+                                    id="lf-phone-c"
+                                    class="ff"
+                                    type="tel"
+                                    name="phone"
+                                    autocomplete="tel"
+                                    pattern="[0-9+()\-\s]{7,18}"
+                                    title="Enter a valid phone number"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-company-c">Company Name</label>
+                                <input
+                                    id="lf-company-c"
+                                    class="ff"
+                                    type="text"
+                                    name="company"
+                                    autocomplete="organization"
+                                    required
+                                />
+                            </div>
                             <button type="submit" class="fsub">
                                 Send Enquiry
                                 <svg
@@ -924,22 +1297,143 @@
                                     <path d="M5 12h14M13 6l6 6-6 6" />
                                 </svg>
                             </button>
-                            <p class="fh">
-                                Your enquiry opens in WhatsApp, ready to send.
-                            </p>
+                            <p class="lf-msg" role="status" aria-live="polite"></p>
                         </form>
+                        <address class="lf-addr">
+                            <div class="lf-an">Marquee Sites</div>
+                            <p>
+                                Zenia Building, Hiranandani Cir, Business Park,
+                                Hiranandani Estate,<br />Thane West, Thane,
+                                Maharashtra 400607
+                            </p>
+                        </address>
                     </div>
                 </div>
-            </section>
+            </div>
+
+            <div
+                id="lf-modal"
+                class="lf-modal"
+                role="dialog"
+                aria-modal="true"
+                aria-label="Start your project"
+            >
+                <div class="lf-bd" data-close></div>
+                <div class="lf-box">
+                    <button type="button" class="lf-x" data-close aria-label="Close">&#215;</button>
+                    <form
+                            class="cf lead-form"
+                            name="marquee-lead"
+                            method="POST"
+                            data-netlify="true"
+                            netlify-honeypot="bot-field"
+                        >
+                            <input
+                                type="hidden"
+                                name="form-name"
+                                value="marquee-lead"
+                            />
+                            <p class="lf-hp" aria-hidden="true">
+                                <label
+                                    >Leave this empty
+                                    <input
+                                        name="bot-field"
+                                        tabindex="-1"
+                                        autocomplete="off"
+                                /></label>
+                            </p>
+                            <h3 class="lf-t">Let's build your website</h3>
+                            <p class="lf-s">
+                                Tell us a bit about you. We'll get back to you by email.
+                            </p>
+                            <div class="lf-f">
+                                <label for="lf-name-m">Name</label>
+                                <input
+                                    id="lf-name-m"
+                                    class="ff"
+                                    type="text"
+                                    name="name"
+                                    autocomplete="name"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-email-m">Email Id</label>
+                                <input
+                                    id="lf-email-m"
+                                    class="ff"
+                                    type="email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-site-m"
+                                    >Current Website
+                                    <span class="lf-o">(optional)</span></label
+                                >
+                                <input
+                                    id="lf-site-m"
+                                    class="ff"
+                                    type="text"
+                                    name="website"
+                                    inputmode="url"
+                                    autocomplete="url"
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-phone-m">Phone Number</label>
+                                <input
+                                    id="lf-phone-m"
+                                    class="ff"
+                                    type="tel"
+                                    name="phone"
+                                    autocomplete="tel"
+                                    pattern="[0-9+()\-\s]{7,18}"
+                                    title="Enter a valid phone number"
+                                    required
+                                />
+                            </div>
+                            <div class="lf-f">
+                                <label for="lf-company-m">Company Name</label>
+                                <input
+                                    id="lf-company-m"
+                                    class="ff"
+                                    type="text"
+                                    name="company"
+                                    autocomplete="organization"
+                                    required
+                                />
+                            </div>
+                            <button type="submit" class="fsub">
+                                Send Enquiry
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M5 12h14M13 6l6 6-6 6" />
+                                </svg>
+                            </button>
+                            <p class="lf-msg" role="status" aria-live="polite"></p>
+                        </form>
+                </div>
+            </div>
 
             <footer style="background: var(--bg)">
-                <div class="wm" aria-hidden="true">Marquee<br />Social</div>
+                <div class="wm" aria-hidden="true">Marquee<br />Sites</div>
                 <div class="mf">
                     <div class="cp">
                         <img
                             src="./assets/ba322608dd8bd1a3fae83801522d7524.jpg"
-                            alt="Marquee Social logo"
-                        /><span>© 2026 Marquee Social Marketing Services</span>
+                            alt="Marquee Sites logo"
+                        /><span>© 2026 Marquee Sites</span>
                     </div>
                     <div class="fl2">
                         <a href="#work">Work</a><a href="#services">Services</a
@@ -953,22 +1447,14 @@
             <script type="text/x-dc" data-dc-script="">
                 class Component extends DCLogic {
                   componentDidMount() {
-                    this._nav();
                     this._webgl();
                     this._reveal();
                     this._drag();
-                    this._form();
-                    this._menu();
+                    this._popup();
+                    this._leadForms();
                     setTimeout(() => {
                       document.querySelectorAll('.hl,.hh,.hs,.ha,.hst').forEach(e => e.classList.add('in'));
                     }, 100);
-                  }
-
-                  _nav() {
-                    const nav = document.getElementById('ms-nav');
-                    if (!nav) return;
-                    const fn = () => nav.classList.toggle('sc', scrollY > 40);
-                    addEventListener('scroll', fn, {passive:true}); fn();
                   }
 
                   _webgl() {
@@ -1059,32 +1545,73 @@
                     t.addEventListener('mousemove', e => { if(!down) return; e.preventDefault(); t.scrollLeft=sl-(e.pageX-t.offsetLeft-sx)*1.2; });
                   }
 
-                  _form() {
-                    const f = document.getElementById('msf');
-                    if (!f) return;
-                    f.addEventListener('submit', e => {
-                      e.preventDefault();
-                      const v = n => (f.elements[n] ? f.elements[n].value.trim() : '');
-                      const msg = ['Hi Marquee Social, I would like to start a project.',
-                        'Name: ' + v('name'), 'Email: ' + v('email'),
-                        'Package: ' + (v('package') || 'Not sure yet'),
-                        v('message') ? 'Details: ' + v('message') : ''].filter(Boolean).join('\n');
-                      window.open('https://wa.me/918850930003?text=' + encodeURIComponent(msg), '_blank', 'noopener');
-                      f.reset();
+                  _popup() {
+                    const modal = document.getElementById('lf-modal');
+                    const work = document.getElementById('work');
+                    if (!modal || !work) return;
+                    const KEY = 'ms-lead-popup';
+                    const seen = () => { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
+                    const mark = () => { try { sessionStorage.setItem(KEY, '1'); } catch (e) {} };
+                    if (seen()) return;
+                    let last = null;
+                    const focusable = () => modal.querySelectorAll('button, input:not(.lf-hp input), a[href]');
+                    const open = () => {
+                      mark();
+                      last = document.activeElement;
+                      modal.classList.add('open');
+                      document.body.style.overflow = 'hidden';
+                      const first = modal.querySelector('input[name="name"]');
+                      if (first) first.focus();
+                      removeEventListener('scroll', check);
+                    };
+                    const close = () => {
+                      modal.classList.remove('open');
+                      document.body.style.overflow = '';
+                      if (last && last.focus) last.focus();
+                    };
+                    const check = () => {
+                      if (work.getBoundingClientRect().bottom < 0) open();
+                    };
+                    addEventListener('scroll', check, {passive:true});
+                    modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', close));
+                    modal.addEventListener('keydown', e => {
+                      if (e.key === 'Escape') { close(); return; }
+                      if (e.key !== 'Tab') return;
+                      const f = [...focusable()].filter(el => el.offsetParent !== null);
+                      if (!f.length) return;
+                      const a = f[0], z = f[f.length - 1];
+                      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+                      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
                     });
                   }
 
-                  _menu() {
-                    const btn = document.getElementById('mb-btn');
-                    const menu = document.getElementById('mb-menu');
-                    const close = document.getElementById('mb-close');
-                    if (btn && menu) {
-                      const open = () => { menu.classList.add('open'); document.body.style.overflow = 'hidden'; };
-                      const shut = () => { menu.classList.remove('open'); document.body.style.overflow = ''; };
-                      btn.addEventListener('click', open);
-                      if (close) close.addEventListener('click', shut);
-                      menu.querySelectorAll('.mb-link').forEach(a => a.addEventListener('click', shut));
-                    }
+                  _leadForms() {
+                    document.querySelectorAll('form.lead-form').forEach(f => {
+                      const msg = f.querySelector('.lf-msg');
+                      const btn = f.querySelector('.fsub');
+                      f.addEventListener('submit', async e => {
+                        e.preventDefault();
+                        if (!f.reportValidity()) return;
+                        btn.disabled = true;
+                        msg.className = 'lf-msg';
+                        msg.textContent = 'Sending…';
+                        try {
+                          const res = await fetch('/', {
+                            method: 'POST',
+                            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+                            body: new URLSearchParams(new FormData(f)).toString()
+                          });
+                          if (!res.ok) throw new Error(res.status);
+                          f.reset();
+                          msg.className = 'lf-msg ok';
+                          msg.textContent = "Thanks, we've got your details. We'll email you shortly.";
+                        } catch (err) {
+                          msg.className = 'lf-msg err';
+                          msg.textContent = 'Something went wrong. Please try again.';
+                        }
+                        btn.disabled = false;
+                      });
+                    });
                   }
 
                   renderVals() { return {}; }
