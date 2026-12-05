@@ -232,6 +232,29 @@
                 overflow-y: auto;
                 border-radius: 18px;
             }
+            .lf-modal.open .lf-bd {
+                animation: lf-fade 0.3s ease both;
+            }
+            .lf-modal.open .lf-box {
+                animation: lf-in 0.3s ease both;
+            }
+            @keyframes lf-fade {
+                from {
+                    opacity: 0;
+                }
+            }
+            @keyframes lf-in {
+                from {
+                    opacity: 0;
+                    transform: translateY(12px);
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .lf-modal.open .lf-bd,
+                .lf-modal.open .lf-box {
+                    animation: none;
+                }
+            }
             .lf-box .cf {
                 padding: 32px;
                 background: var(--surface);
@@ -1547,32 +1570,63 @@
 
                   _popup() {
                     const modal = document.getElementById('lf-modal');
-                    const work = document.getElementById('work');
-                    if (!modal || !work) return;
+                    if (!modal) return;
                     const KEY = 'ms-lead-popup';
+                    const DELAY = 5000;      // ms on the page before the pop-up opens
+                    const GESTURES = 2;      // separate scroll gestures before it opens
+                    const PAUSE = 400;       // ms of scroll silence that ends a gesture
                     const seen = () => { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
                     const mark = () => { try { sessionStorage.setItem(KEY, '1'); } catch (e) {} };
                     if (seen()) return;
-                    let last = null;
+
+                    let last = null, timer = null, count = 0, lastScroll = 0, armed = false;
                     const focusable = () => modal.querySelectorAll('button, input:not(.lf-hp input), a[href]');
+
+                    // Don't interrupt a visitor who is already filling in a form on the page.
+                    const busy = () => {
+                      const a = document.activeElement;
+                      return !!(a && a.closest && a.closest('form.lead-form') && !modal.contains(a));
+                    };
+                    const disarm = () => {
+                      clearTimeout(timer);
+                      removeEventListener('scroll', onScroll);
+                      document.removeEventListener('visibilitychange', onVisible);
+                    };
                     const open = () => {
+                      if (modal.classList.contains('open')) return;
+                      disarm();
                       mark();
                       last = document.activeElement;
                       modal.classList.add('open');
                       document.body.style.overflow = 'hidden';
                       const first = modal.querySelector('input[name="name"]');
                       if (first) first.focus();
-                      removeEventListener('scroll', check);
                     };
                     const close = () => {
                       modal.classList.remove('open');
                       document.body.style.overflow = '';
                       if (last && last.focus) last.focus();
                     };
-                    const check = () => {
-                      if (work.getBoundingClientRect().bottom < 0) open();
+                    // Trigger 1: the second scroll gesture.
+                    const onScroll = () => {
+                      const now = Date.now();
+                      if (now - lastScroll > PAUSE) count++;
+                      lastScroll = now;
+                      if (count >= GESTURES && !busy()) open();
                     };
-                    addEventListener('scroll', check, {passive:true});
+                    // Trigger 2: 5 seconds on the page (counted while the tab is visible).
+                    const onTimer = () => {
+                      if (document.hidden) { armed = true; return; }
+                      if (!busy()) open();
+                    };
+                    const onVisible = () => {
+                      if (!document.hidden && armed) { armed = false; timer = setTimeout(onTimer, 0); }
+                    };
+
+                    addEventListener('scroll', onScroll, {passive:true});
+                    document.addEventListener('visibilitychange', onVisible);
+                    timer = setTimeout(onTimer, DELAY);
+
                     modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', close));
                     modal.addEventListener('keydown', e => {
                       if (e.key === 'Escape') { close(); return; }
